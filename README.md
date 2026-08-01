@@ -4,6 +4,15 @@
 > Submission 2 | AI Operations Engineer Hiring Assignment
 
 ---
+# Live Demo
+
+### Frontend (Vercel)
+
+https://quickmove-ai-portal-7vr6iejq8-iranna.vercel.app/
+
+### Backend API (Render)
+
+https://quickmove-ai-backend.onrender.com/
 
 ## Project Overview
 
